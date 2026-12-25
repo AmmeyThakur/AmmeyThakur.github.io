@@ -1,2 +1,0 @@
-# AmmeyThakur.github.io
-Portfolio
